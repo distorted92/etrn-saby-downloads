@@ -1,6 +1,6 @@
 {
-  "tag": "v1.7.42",
-  "size": 20295562,
-  "sha256": "8a216c2e2ba2974abcd6a9eb0b59c2f6f165e09803aff140c11f4dc48d87c655",
-  "commit": "af5b4d2596882373ab350326b3311e5ad883493f"
+  "tag": "v1.7.43",
+  "size": 20298037,
+  "sha256": "96a94c0727c86a306339848c6eaa22870ef03890ba904caa6bd37fd640d202cf",
+  "commit": "bc2ca75f321450a45af0852ce340d1adc914afd8"
 }
